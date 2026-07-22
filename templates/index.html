@@ -1,0 +1,117 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Rhei Cell - Assistência Técnica
+{% endblock %}
+
+{% block content %}
+
+<header id="inicio">
+    <section class="hero">
+        <div class="hero-texto">
+            <h1>Conserto de Celulares e Computadores</h1>
+            <p>
+                Assistência técnica especializada em Anápolis.
+                Trabalhamos com troca de tela, bateria, conector,
+                manutenção de notebooks e computadores.
+            </p>
+            <a class="btn"
+               href="https://wa.me/5562993828164"
+               target="_blank">
+               Solicitar Orçamento
+            </a>
+        </div>
+        <div class="hero-imagem">
+            <img src="{{ url_for('static', filename='img-landpage.jpeg') }}"
+                 alt="Rhei Cell - Assistência Técnica">
+        </div>
+    </section>
+</header>
+
+<section id="servicos" class="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>📱 Celulares</h3>
+            <p>Troca de tela, bateria e conector de carga.</p>
+        </div>
+        <div class="card">
+            <h3>💻 Computadores</h3>
+            <p>Formatação, limpeza e upgrades de hardware.</p>
+        </div>
+        <div class="card">
+            <h3>🖥️ Notebooks</h3>
+            <p>Reparo completo e manutenção preventiva.</p>
+        </div>
+    </div>
+</section>
+
+<section id="vantagens" class="vantagens">
+    <h2>Por que escolher a Rhei Cell?</h2>
+    <div class="vantagens-grid">
+        <div class="vantagem">
+            <span>⚡</span>
+            <h3>Atendimento Rápido</h3>
+            <p>Seu aparelho pronto no menor tempo possível.</p>
+        </div>
+        <div class="vantagem">
+            <span>🛡️</span>
+            <h3>Garantia</h3>
+            <p>Todos os serviços possuem garantia.</p>
+        </div>
+        <div class="vantagem">
+            <span>⭐</span>
+            <h3>Peças de Qualidade</h3>
+            <p>Utilizamos peças confiáveis e de excelente qualidade.</p>
+        </div>
+    </div>
+</section>
+
+<section id="acessorios-home" class="acessorios-home">
+    <h2>Acessórios</h2>
+    <p class="subtitulo">Complete seu dispositivo com os melhores acessórios</p>
+    <div class="acessorios-grid-home">
+        <div class="acessorio-item">
+            <img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=200&h=200&fit=crop" alt="Carregadores">
+            <h4>🔌 Carregadores</h4>
+        </div>
+        <div class="acessorio-item">
+            <img src="https://images.unsplash.com/photo-1623869675781-80aa31012a5a?w=200&h=200&fit=crop" alt="Cabos">
+            <h4>🔗 Cabos</h4>
+        </div>
+        <div class="acessorio-item">
+            <img src="https://images.unsplash.com/photo-1590674899484-d5640d0f7b3c?w=200&h=200&fit=crop" alt="Fones">
+            <h4>🎧 Fones</h4>
+        </div>
+        <div class="acessorio-item">
+            <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=200&h=200&fit=crop" alt="Fones Bluetooth">
+            <h4>📶 Sem Fio</h4>
+        </div>
+        <div class="acessorio-item">
+            <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=200&h=200&fit=crop" alt="Gamer">
+            <h4>🎮 Linha Gamer</h4>
+        </div>
+        <div class="acessorio-item">
+            <img src="https://images.unsplash.com/photo-1563448676873-6d1aa9d0c910?w=200&h=200&fit=crop" alt="Capas">
+            <h4>📱 Capas</h4>
+        </div>
+        <div class="acessorio-item">
+            <img src="https://images.unsplash.com/photo-1601445638532-3c6f6c3aa1d6?w=200&h=200&fit=crop" alt="Películas">
+            <h4>🛡️ Películas</h4>
+        </div>
+        <div class="acessorio-item">
+            <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=200&h=200&fit=crop" alt="Caixas de Som">
+            <h4>🔊 Caixas de Som</h4>
+        </div>
+    </div>
+    <div class="ver-todos">
+        <a href="/acessorios" class="btn">Ver Todos os Acessórios</a>
+    </div>
+</section>
+
+<footer id="contato">
+    <p>© 2026 Rhei Cell - Todos os direitos reservados</p>
+</footer>
+
+{% endblock %}
+

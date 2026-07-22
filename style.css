@@ -1,0 +1,390 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#0f3d4c);
+    color:white;
+}
+
+header{
+    min-height:100vh;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 10%;
+}
+
+nav h2{
+    font-size:32px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    background:#22c55e;
+    padding:12px 22px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+nav a:hover{
+    transform:scale(1.05);
+}
+
+.hero{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    height:80vh;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    max-width:700px;
+    color:#d8d8d8;
+    margin-bottom:35px;
+}
+
+
+  .btn{
+    display:inline-block;
+    padding:18px 40px;
+    background:#22c55e;
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+    font-size:20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#16a34a;
+    transform:translateY(-5px);
+}
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+.servicos{
+    padding:80px 10%;
+}
+
+.servicos h2{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:50px;
+
+}
+<section class="vantagens">
+
+    <h2>Por que escolher a Rhei Cell?</h2>
+
+    <div class="vantagens-grid">
+
+        <div class="vantagem">
+            <span>⚡</span>
+            <h3>Atendimento Rápido</h3>
+            <p>Seu aparelho pronto no menor tempo possível.</p>
+        </div>
+
+        <div class="vantagem">
+            <span>🛡️</span>
+            <h3>Garantia</h3>
+            <p>Todos os serviços possuem garantia.</p>
+        </div>
+
+        <div class="vantagem">
+            <span>⭐</span>
+            <h3>Peças de Qualidade</h3>
+            <p>Utilizamos peças confiáveis e de excelente qualidade.</p>
+        </div>
+
+    </div>
+
+</section>
+
+.vantagens{
+    padding:90px 10%;
+    background:#111827;
+}
+
+.vantagens h2{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:50px;
+}
+
+.vantagens-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.vantagem{
+    background:#1f2937;
+    padding:35px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.vantagem:hover{
+    transform:translateY(-10px);
+}
+
+.vantagem span{
+    font-size:50px;
+}
+
+.vantagem h3{
+    margin:20px 0;
+    font-size:28px;
+}
+
+.vantagem p{
+    color:#d1d5db;
+}
+
+.card{
+
+    background:#1e293b;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    transition:.4s;
+
+    cursor:pointer;
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+
+    height:4px;
+
+    background:#22c55e;
+
+    left:0;
+
+    top:0;
+
+}
+
+.card:hover{
+
+    transform:translateY(-15px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.45);
+
+}
+}
+
+footer{
+    padding:40px;
+    text-align:center;
+    background:#0b1120;
+    margin-top:70px;
+}
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    max-width:1200px;
+    margin:0 auto;
+    min-height:90vh;
+    padding:40px;
+    gap:60px;
+}
+
+.hero-texto{
+    flex:1;
+}
+
+.hero-texto h1{
+    font-size:58px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.hero-texto p{
+    font-size:22px;
+    color:#d1d5db;
+    margin-bottom:35px;
+    line-height:1.6;
+}
+
+.hero-imagem{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-imagem img{
+    width:100%;
+    max-width:520px;
+    border-radius:20px;
+    box-shadow:0 20px 60px rgba(0,0,0,.35);
+}
+/* ================= NAVBAR ================= */
+
+.navbar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    background:rgba(15,23,42,.92);
+
+    backdrop-filter:blur(10px);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 8%;
+
+    z-index:1000;
+
+}
+
+.logo{
+
+    font-size:30px;
+
+    font-weight:bold;
+
+}
+
+.menu{
+
+    display:flex;
+
+    gap:35px;
+
+    list-style:none;
+
+}
+
+.menu a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.menu a:hover{
+
+    color:#22c55e;
+
+}
+
+.btn-menu{
+
+    background:#22c55e;
+
+    color:white;
+
+    padding:12px 22px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.btn-menu:hover{
+
+    background:#16a34a;
+
+}
+
+header{
+
+    padding-top:100px;
+
+}
+/* ================= BOTÃO WHATSAPP ================= */
+
+.whatsapp{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:70px;
+
+    height:70px;
+
+    background:#25D366;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:34px;
+
+    color:white;
+
+    text-decoration:none;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+    transition:.3s;
+
+    z-index:9999;
+
+}
+
+.whatsapp:hover{
+
+    transform:scale(1.15);
+
+}
